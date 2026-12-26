@@ -12,6 +12,7 @@ Based in Barreirinhas, Maranhão, Brazil · Open to remote opportunities
 [![Portfolio](https://img.shields.io/badge/Portfolio-is--dev--portfolio.vercel.app-0A1F44?style=for-the-badge)](https://is-dev-portfolio.vercel.app)
 [![EloTuri](https://img.shields.io/badge/EloTuri-eloturi.vercel.app-0A1F44?style=for-the-badge)](https://eloturi.vercel.app)
 [![Instagram](https://img.shields.io/badge/Instagram-@italosergio.com.br-0A1F44?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/italosergio.com.br)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-in%2Fitalosergio-0A1F44?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/italosergio)
 
 </div>
 
