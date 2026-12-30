@@ -6,11 +6,11 @@
 
 ### Full-stack developer building tourism tech in the Lençóis Maranhenses
 
-Creator of **[EloTuri](https://eloturi.vercel.app)** — the platform connecting travel agencies and lodgings.
+Creator of **[EloTuri](https://eloturi.com.br)** — the platform connecting travel agencies and lodgings.
 Based in Barreirinhas, Maranhão, Brazil · Open to remote opportunities
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-is--dev--portfolio.vercel.app-0A1F44?style=for-the-badge)](https://is-dev-portfolio.vercel.app)
-[![EloTuri](https://img.shields.io/badge/EloTuri-eloturi.vercel.app-0A1F44?style=for-the-badge)](https://eloturi.vercel.app)
+[![EloTuri](https://img.shields.io/badge/EloTuri-eloturi.com.br-0A1F44?style=for-the-badge)](https://eloturi.com.br)
 [![Instagram](https://img.shields.io/badge/Instagram-@italosergio.com.br-0A1F44?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/italosergio.com.br)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-in%2Fitalosergio-0A1F44?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/italosergio)
 
@@ -30,7 +30,7 @@ Tourism in the Lençóis Maranhenses still runs on phone calls, spreadsheets and
 
 | Project | What it is | Status |
 |---|---|---|
-| [EloTuri](https://eloturi.vercel.app) | Platform connecting agencies and lodgings in the Lençóis Maranhenses | Beta |
+| [EloTuri](https://eloturi.com.br) | Platform connecting agencies and lodgings in the Lençóis Maranhenses | Beta |
 | [Portfolio V3](https://is-dev-portfolio.vercel.app) | My portfolio: tourism-tech projects with search by category, name and date | Live |
 | [CicloDados](https://ameciclo.org/dados/ciclodados) | Data platform unifying Ameciclo's systems — cycling mobility and right to the city | Finished |
 
@@ -54,7 +54,7 @@ Before tourism tech, I built digital platforms for social impact — including *
 
 ## Em português
 
-Desenvolvedor full stack em Barreirinhas/MA, criando tecnologia para o turismo dos Lençóis Maranhenses. Sou o criador do **[EloTuri](https://eloturi.vercel.app)** — *"Agências e hospedagens conectadas pelo mesmo elo"* — e construo sites para agências, hospedagens, restaurantes, passeios e transfers, sempre com identidade própria e reserva pelo WhatsApp.
+Desenvolvedor full stack em Barreirinhas/MA, criando tecnologia para o turismo dos Lençóis Maranhenses. Sou o criador do **[EloTuri](https://eloturi.com.br)** — *"Agências e hospedagens conectadas pelo mesmo elo"* — e construo sites para agências, hospedagens, restaurantes, passeios e transfers, sempre com identidade própria e reserva pelo WhatsApp.
 
 - Portfólio: [is-dev-portfolio.vercel.app](https://is-dev-portfolio.vercel.app)
 - Instagram profissional: [@italosergio.com.br](https://www.instagram.com/italosergio.com.br)
